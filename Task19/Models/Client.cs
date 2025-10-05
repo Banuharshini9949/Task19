@@ -1,0 +1,15 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace Task19.Models
+{
+    public class Client
+    {
+        [Key]
+        public int ClientId { get; set; }
+        public string ClientName { get; set; }
+        public string Email { get; set; }
+        public string Phone { get; set; }
+        public string Address { get; set; }
+    }
+}
+
